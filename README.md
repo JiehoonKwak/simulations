@@ -22,12 +22,11 @@ Documentation and research are maintained in English.
 
 ## Data continuity
 
-[`data-manifest`](data-manifest) declares retained empirical inputs and extraction
-provenance under `ai-work-inequality/data`, including provenance not yet owned by
-Git. Private original inputs stay outside Git. Cloud access is enabled; data
-authority is external-storage, without external-sync enrollment. The
-[repository README](README.md) owns conversation
-handoff instructions.
+Retained empirical inputs and their provenance are under `ai-work-inequality/data`
+(raw public downloads are ignored, and the extract scripts list their source URLs).
+Private original inputs stay outside Git.
+See the [repository README](README.md) for
+conversation handoff instructions.
 
 ## Publication and rights
 
