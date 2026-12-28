@@ -10,3 +10,6 @@ __pycache__/
 **/data/raw/
 private/
 outputs/
+.agents/interview/
+.agents/clean/
+synced/
