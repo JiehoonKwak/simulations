@@ -10,7 +10,9 @@ My personal lab for exploring questions through small, reproducible simulations 
 
 ## Organization
 
-Each simulation lives in its own top-level folder. Start with its README for current decisions, open questions, and available run instructions. Add project-local folders such as `docs/`, `researches/`, `scripts/`, and `artifacts/` as needed. The [unfinished work](STATE.md) lists current work, next steps and blockers; each project's README and topic docs own current behavior and decisions. Repository-wide agent guidance lives in [AGENTS.md](AGENTS.md). Documentation and research are maintained in English.
+Each simulation lives in its own top-level folder. Start with its README for run instructions and links to the current model, evidence and decisions. Add project-local folders such as `docs/`, `researches/`, `scripts/`, and `artifacts/` as needed. Documentation and research are maintained in English.
+
+See [GitHub Issues](https://github.com/JiehoonKwak/simulations/issues) for deferred work, [STATE.md](STATE.md) for active handoffs and temporary blockers, and [AGENTS.md](AGENTS.md) for repository-wide guidance.
 
 ## Data continuity
 
