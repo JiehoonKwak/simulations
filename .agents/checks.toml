@@ -1,0 +1,10 @@
+[[test]]
+id = "ai-work-inequality-tests"
+paths = [
+  "ai-work-inequality/package.json",
+  "ai-work-inequality/tests/**",
+  "ai-work-inequality/web/*.mjs",
+]
+runs_on = ["local"]
+run = "node --test ai-work-inequality/tests/*.test.mjs"
+timeout = 60
